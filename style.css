@@ -1,0 +1,9 @@
+.social-links .link {
+  color: teal;
+}
+
+/* Два і більше селекторів для одного правила поділяються комою */
+.social-links .link:hover,
+.social-links .link:focus {
+  color: orange;
+}
